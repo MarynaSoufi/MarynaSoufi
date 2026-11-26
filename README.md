@@ -1,4 +1,4 @@
-![my photo](./img/banner1.svg)
+
 
 
 Hello, My name is Maryna Soufi
